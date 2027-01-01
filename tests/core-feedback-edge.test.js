@@ -11,7 +11,11 @@ import path from "node:path";
 import { handleFeedbackCommand } from "../dist/cli/feedback.js";
 import { computeF1FromFeedback, scanHistory } from "../dist/core/feedback.js";
 
-const PERIOD = "2026-01-01T00:00:00Z/2027-01-01T00:00:00Z";
+// Around now: a fixed end date made this test fail from 2027-01-01 on.
+const DAY_MS = 24 * 60 * 60 * 1000;
+const PERIOD = [-DAY_MS, DAY_MS]
+  .map((offset) => new Date(Date.now() + offset).toISOString())
+  .join("/");
 
 async function makeRoot(prefix) {
   return mkdtemp(path.join(os.tmpdir(), prefix));
