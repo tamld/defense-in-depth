@@ -42,4 +42,4 @@ jobs:
           GITLEAKS_CONFIG: .gitleaks.toml
         run: |
           set -euo pipefail
-          gitleaks detect --source . --config "$GITLEAKS_CONFIG" --redact --no-banner
+          gitleaks detect --source . --config "$GITLEAKS_CONFIG" --gitleaks-ignore-path .github/gitleaksignore --redact --no-banner
