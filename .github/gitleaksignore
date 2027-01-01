@@ -1,0 +1,14 @@
+# Made-up keys in the specification of the secret detection guard (tests/fixtures/secret-detection/edge_cases.md).
+# One line for each finding: a real secret, also in the same file, still fails the scan.
+3c93b991fbcefe82715ec5d708c1c15b800d07cc:tests/fixtures/secret-detection/edge_cases.md:aws-access-token:22
+3c93b991fbcefe82715ec5d708c1c15b800d07cc:tests/fixtures/secret-detection/edge_cases.md:aws-access-token:23
+3c93b991fbcefe82715ec5d708c1c15b800d07cc:tests/fixtures/secret-detection/edge_cases.md:aws-access-token:24
+3c93b991fbcefe82715ec5d708c1c15b800d07cc:tests/fixtures/secret-detection/edge_cases.md:aws-access-token:25
+3c93b991fbcefe82715ec5d708c1c15b800d07cc:tests/fixtures/secret-detection/edge_cases.md:generic-api-key:41
+3c93b991fbcefe82715ec5d708c1c15b800d07cc:tests/fixtures/secret-detection/edge_cases.md:generic-api-key:42
+3c93b991fbcefe82715ec5d708c1c15b800d07cc:tests/fixtures/secret-detection/edge_cases.md:github-app-token:28
+3c93b991fbcefe82715ec5d708c1c15b800d07cc:tests/fixtures/secret-detection/edge_cases.md:github-app-token:29
+3c93b991fbcefe82715ec5d708c1c15b800d07cc:tests/fixtures/secret-detection/edge_cases.md:github-oauth:27
+3c93b991fbcefe82715ec5d708c1c15b800d07cc:tests/fixtures/secret-detection/edge_cases.md:github-pat:26
+3c93b991fbcefe82715ec5d708c1c15b800d07cc:tests/fixtures/secret-detection/edge_cases.md:github-refresh-token:30
+3c93b991fbcefe82715ec5d708c1c15b800d07cc:tests/fixtures/secret-detection/edge_cases.md:private-key:20
